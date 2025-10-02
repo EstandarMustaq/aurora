@@ -5,13 +5,14 @@
   "scripts": {
     "start": "node app.js",
     "dev": "nodemon app.js",
+    "start-web": "node run.js",
     "create-admin": "node createAdmin.js"
   },
   "keywords": [],
   "author": "Estandar Mustaq <estandarmustaque@hotmail.com>",
-  "license": "ISC",
-  "description": "Um site de notícias com painel administrativo interativo",
-    "dependencies": {
+  "license": "MIT",
+  "description": "Aurora News - Sistema de Gerenciamento de Conteúdo (CMS) para Notícias",
+  "dependencies": {
     "bcryptjs": "^2.4.3",
     "body-parser": "^1.20.3",
     "cookie-parser": "^1.4.7",
@@ -29,6 +30,8 @@
     "express-mongo-sanitize": "^2.2.0",
     "express-rate-limit": "^7.5.0",
     "helmet": "^7.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1"
   }
 }
-

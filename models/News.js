@@ -1,16 +1,15 @@
-const mongoose = require('mongoose');
+const mongoose = require("mongoose");
 
 const newsSchema = new mongoose.Schema({
-    title: { type: String, required: true },
-    content: { type: String, required: true },
-    author: { type: String, required: true },
-    category: { type: String, required: true }, // Nova categoria
-    image: { type: String }, // URL da image 
-    createdAt: {
-        type: Date,
-        default: Date.now
-    }
+  title: { type: String, required: true },
+  content: { type: String, required: true },
+  author: { type: String, required: true },
+  category: { type: String, required: true }, // Nova categoria
+  image: { type: String }, // URL da image
+  createdAt: {
+    type: Date,
+    default: Date.now,
+  },
 });
 
-module.exports = mongoose.model('News', newsSchema);
-
+module.exports = mongoose.model("News", newsSchema);
